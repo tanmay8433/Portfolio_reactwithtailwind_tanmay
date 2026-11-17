@@ -31,8 +31,9 @@ export const Home = () => {
   <p className="text-gray-400 text-lg md:text-xl mb-10 max-w-3xl mx-auto leading-8">
     Software Engineer with professional experience in frontend development,
     specializing in React, JavaScript, API integration, real-time
-    applications, and interactive experiences with technologies like
-    PixiJS and GSAP.
+    applications.
+    {/* , and interactive experiences with technologies like */}
+    {/* PixiJS and GSAP. */}
   </p>
 
   {/* Buttons */}

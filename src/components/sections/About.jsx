@@ -12,8 +12,8 @@ export const About = () => {
     "SignalR",
     "API Integration",
     "Redux Toolkit",
-    "PixiJS",
-    "GSAP",
+    // "PixiJS",
+    // "GSAP",
     "Git",
   ];
 
@@ -57,9 +57,10 @@ export const About = () => {
       <p className="text-gray-300 text-base md:text-lg leading-8">
         My experience includes developing responsive user interfaces,
         reusable components, state management, API integration, and
-        real-time communication. I&apos;ve also worked with technologies such
+        real-time communication. 
+        {/* I&apos;ve also worked with technologies such
         as PixiJS and GSAP to create interactive and engaging web
-        experiences.
+        experiences. */}
       </p>
 
       <p className="text-gray-300 text-base md:text-lg leading-8">

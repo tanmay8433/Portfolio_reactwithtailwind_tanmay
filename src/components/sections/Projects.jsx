@@ -13,15 +13,15 @@ export const Projects = () => {
     "Redux Toolkit",
   ];
 
-  const projectTech1 = [
-    "HTML",
-    "CSS",
-    "Bootstrap",
-    "JavaScript",
-    "PixiJS",
-    "GSAP",
-    "Git",
-  ];
+  // const projectTech1 = [
+  //   "HTML",
+  //   "CSS",
+  //   "Bootstrap",
+  //   "JavaScript",
+  //   // "PixiJS",
+  //   // "GSAP",
+  //   "Git",
+  // ];
   const webProjectTech = [
   "React",
   "JavaScript",
@@ -98,7 +98,7 @@ export const Projects = () => {
     </div>
 
     {/* Project 2 - HTML5 Games */}
-    <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm p-6 md:p-8 hover:-translate-y-1 hover:border-cyan-500/30 hover:shadow-[0_8px_30px_rgba(34,211,238,0.12)] transition-all duration-300 flex flex-col justify-between">
+    {/* <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm p-6 md:p-8 hover:-translate-y-1 hover:border-cyan-500/30 hover:shadow-[0_8px_30px_rgba(34,211,238,0.12)] transition-all duration-300 flex flex-col justify-between">
       <div>
         <div className="flex items-start justify-between gap-4 mb-3">
           <h3 className="text-2xl font-semibold text-white">
@@ -139,7 +139,7 @@ export const Projects = () => {
           View Project →
         </a>
       </div>
-    </div>
+    </div> */}
 
     {/* Project 3 - Perys Bingo */}
     <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm p-6 md:p-8 hover:-translate-y-1 hover:border-blue-500/30 hover:shadow-[0_8px_30px_rgba(59,130,246,0.12)] transition-all duration-300 flex flex-col justify-between">
@@ -224,7 +224,7 @@ export const Projects = () => {
     </div>
 
     {/* Project 5 - Resident Rev */}
-    <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm p-6 md:p-8 hover:-translate-y-1 hover:border-blue-500/30 hover:shadow-[0_8px_30px_rgba(59,130,246,0.12)] transition-all duration-300 flex flex-col justify-between md:col-span-2">
+    <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm p-6 md:p-8 hover:-translate-y-1 hover:border-blue-500/30 hover:shadow-[0_8px_30px_rgba(59,130,246,0.12)] transition-all duration-300 flex flex-col justify-between ">
       <div>
         <div className="flex items-start justify-between gap-4 mb-3">
           <h3 className="text-2xl font-semibold text-white">
